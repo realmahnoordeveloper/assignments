@@ -1,0 +1,35 @@
+body{
+    font-family: Fraunces;
+    text-align: left;
+    background-color: #EEE6CA;
+}
+h1{
+    text-align: center;
+    color: darkred;
+    font-weight: 1000;
+    cursor: not-allowed;
+    background-color: #CFAB8D;
+    letter-spacing: 20px;
+    word-spacing: 10px;
+   }
+ p{
+     text-decoration: none;
+     line-height: 20px;
+     letter-spacing: normal;
+     font-size:large;
+
+ }
+ h3{
+       color: darkred;
+        text-align: left;
+        background-color: #CFAB8D;
+ }
+ th{
+    color: rgba(180,10, 10, 0.9);
+ }
+ a{
+   cursor: grab;
+   text-decoration: none;
+ }
+
+
